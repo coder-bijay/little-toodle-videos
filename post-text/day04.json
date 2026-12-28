@@ -1,0 +1,119 @@
+[
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Mine! Mine! All mine! 🦆 Dilly the duck finds a giant watermelon and will not share it. Then it rolls away! Who will come and help?\n\nTalk about it: How did Penny and Percy feel? What could you share with a friend today?\n\n#KidsStories #StoryTime #SharingIsCaring #MoralStories #BedtimeStories #KindnessForKids #DuckStory #PreschoolStories #KidsLearning #KidsVideos",
+  "providers": [
+   {
+    "network": "youtube"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/youtube-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/youtube-thumbnail.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-29T18:30:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "youtubeData": {
+   "title": "The Duck Who Would Not Share 🦆🍉 Kids Story About Sharing",
+   "type": "video",
+   "privacy": "public",
+   "tags": [
+    "kids story",
+    "sharing story for kids",
+    "moral stories for children",
+    "bedtime stories",
+    "duck story",
+    "story time",
+    "kindness for kids",
+    "preschool stories",
+    "animal stories"
+   ],
+   "category": "EDUCATION",
+   "madeForKids": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Mine! Mine! All mine! 🦆 Dilly the duck finds a giant watermelon and will not share it. Then it rolls away! Who will come and help?\n\n#KidsStories #StoryTime #SharingIsCaring #BedtimeStories #KidsLearning",
+  "providers": [
+   {
+    "network": "youtube"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-29T18:31:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "youtubeData": {
+   "title": "The Duck Who Would Not Share 🦆🍉 Kids Story About Sharing #Shorts",
+   "type": "short",
+   "privacy": "public",
+   "tags": [
+    "kids story",
+    "sharing story for kids",
+    "moral stories for children",
+    "bedtime stories",
+    "duck story",
+    "story time",
+    "kindness for kids",
+    "preschool stories",
+    "animal stories"
+   ],
+   "category": "EDUCATION",
+   "madeForKids": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "The Duck Who Would Not Share 🦆🍉 Kids Story About Sharing\nMine! Mine! All mine! 🦆 Dilly the duck finds a giant watermelon and will not share it. Then it rolls away! Who will come and help?\n\n#KidsStories #StoryTime #SharingIsCaring #BedtimeStories #KidsLearning",
+  "providers": [
+   {
+    "network": "tiktok"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-29T18:32:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "tiktokData": {
+   "title": "The Duck Who Would Not Share 🦆🍉 Kids Story About Sharing",
+   "privacyOption": "PUBLIC_TO_EVERYONE",
+   "isAigc": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "The Duck Who Would Not Share 🦆🍉 Kids Story About Sharing\n\nMine! Mine! All mine! 🦆 Dilly the duck finds a giant watermelon and will not share it. Then it rolls away! Who will come and help?\n\nTalk about it: How did Penny and Percy feel? What could you share with a friend today?\n\n#KidsStories #StoryTime #SharingIsCaring #BedtimeStories #KidsLearning",
+  "providers": [
+   {
+    "network": "instagram"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-04/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-29T18:33:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "instagramData": {
+   "type": "REEL",
+   "isAiGenerated": true
+  }
+ }
+]

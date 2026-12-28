@@ -1,0 +1,117 @@
+[
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Doctor Nina answers the smelliest question ever! 💨😂 Travel inside your gut, meet the tiny helpers who live there, and find out where all that gas comes from.\n\nShare this fact at dinner and see who laughs first. (And say excuse me!)\n\n#ScienceForKids #GrossScience #HumanBody #FunFacts #WhyDoWeFart #FunnyScience #BodyFacts #STEM #LearnOnYouTube #KidsLearning",
+  "providers": [
+   {
+    "network": "youtube"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/youtube-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/youtube-thumbnail.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-30T18:30:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "youtubeData": {
+   "title": "Why Do We Fart?! 💨 Gross but TRUE Science",
+   "type": "video",
+   "privacy": "public",
+   "tags": [
+    "why do we fart",
+    "gross science for kids",
+    "human body for kids",
+    "digestive system for kids",
+    "gut bacteria",
+    "funny science",
+    "body facts",
+    "kids science"
+   ],
+   "category": "EDUCATION",
+   "madeForKids": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Doctor Nina answers the smelliest question ever! 💨😂 Travel inside your gut, meet the tiny helpers who live there, and find out where all that gas comes from.\n\n#WhyDoWeFart #ScienceForKids #HumanBody #FunFacts #KidsLearning",
+  "providers": [
+   {
+    "network": "youtube"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-30T18:31:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "youtubeData": {
+   "title": "Why Do We Fart?! 💨 Gross but TRUE Science #Shorts",
+   "type": "short",
+   "privacy": "public",
+   "tags": [
+    "why do we fart",
+    "gross science for kids",
+    "human body for kids",
+    "digestive system for kids",
+    "gut bacteria",
+    "funny science",
+    "body facts",
+    "kids science"
+   ],
+   "category": "EDUCATION",
+   "madeForKids": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Why Do We Fart?! 💨 Gross but TRUE Science\nDoctor Nina answers the smelliest question ever! 💨😂 Travel inside your gut, meet the tiny helpers who live there, and find out where all that gas comes from.\n\n#WhyDoWeFart #ScienceForKids #HumanBody #FunFacts #KidsLearning",
+  "providers": [
+   {
+    "network": "tiktok"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-30T18:32:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "tiktokData": {
+   "title": "Why Do We Fart?! 💨 Gross but TRUE Science",
+   "privacyOption": "PUBLIC_TO_EVERYONE",
+   "isAigc": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Why Do We Fart?! 💨 Gross but TRUE Science\n\nDoctor Nina answers the smelliest question ever! 💨😂 Travel inside your gut, meet the tiny helpers who live there, and find out where all that gas comes from.\n\nShare this fact at dinner and see who laughs first. (And say excuse me!)\n\n#WhyDoWeFart #ScienceForKids #HumanBody #FunFacts #KidsLearning",
+  "providers": [
+   {
+    "network": "instagram"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-05/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-30T18:33:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "instagramData": {
+   "type": "REEL",
+   "isAiGenerated": true
+  }
+ }
+]

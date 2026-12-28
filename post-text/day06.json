@@ -1,0 +1,117 @@
+[
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Moo! Oink! Quack! Baa! 🐮🐷🦆🐑 Sing Old MacDonald with Amira and Mr. Green, and learn the animal sounds. Big words on screen make it easy to sing along.\n\nWhich animal is your favorite? Sing your own verse at home!\n\n#OldMacDonald #NurseryRhymes #KidsSongs #AnimalSounds #FarmAnimals #ToddlerSongs #SingAlong #PreschoolLearning #BabySongs #KidsVideos",
+  "providers": [
+   {
+    "network": "youtube"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/youtube-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/youtube-thumbnail.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-31T18:30:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "youtubeData": {
+   "title": "Old MacDonald Had a Farm 🐮 Animal Sounds Song for Kids",
+   "type": "video",
+   "privacy": "public",
+   "tags": [
+    "old macdonald had a farm",
+    "nursery rhymes",
+    "animal sounds for kids",
+    "farm animals song",
+    "toddler songs",
+    "sing along songs",
+    "preschool songs",
+    "kids songs with lyrics"
+   ],
+   "category": "EDUCATION",
+   "madeForKids": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Moo! Oink! Quack! Baa! 🐮🐷🦆🐑 Sing Old MacDonald with Amira and Mr. Green, and learn the animal sounds. Big words on screen make it easy to sing along.\n\n#OldMacDonald #NurseryRhymes #KidsSongs #AnimalSounds #ToddlerSongs",
+  "providers": [
+   {
+    "network": "youtube"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-31T18:31:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "youtubeData": {
+   "title": "Old MacDonald Had a Farm 🐮 Animal Sounds Song for Kids #Shorts",
+   "type": "short",
+   "privacy": "public",
+   "tags": [
+    "old macdonald had a farm",
+    "nursery rhymes",
+    "animal sounds for kids",
+    "farm animals song",
+    "toddler songs",
+    "sing along songs",
+    "preschool songs",
+    "kids songs with lyrics"
+   ],
+   "category": "EDUCATION",
+   "madeForKids": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Old MacDonald Had a Farm 🐮 Animal Sounds Song for Kids\nMoo! Oink! Quack! Baa! 🐮🐷🦆🐑 Sing Old MacDonald with Amira and Mr. Green, and learn the animal sounds. Big words on screen make it easy to sing along.\n\n#OldMacDonald #NurseryRhymes #KidsSongs #AnimalSounds #ToddlerSongs",
+  "providers": [
+   {
+    "network": "tiktok"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-31T18:32:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "tiktokData": {
+   "title": "Old MacDonald Had a Farm 🐮 Animal Sounds Song for Kids",
+   "privacyOption": "PUBLIC_TO_EVERYONE",
+   "isAigc": true
+  }
+ },
+ {
+  "autoPublish": true,
+  "draft": false,
+  "text": "Old MacDonald Had a Farm 🐮 Animal Sounds Song for Kids\n\nMoo! Oink! Quack! Baa! 🐮🐷🦆🐑 Sing Old MacDonald with Amira and Mr. Green, and learn the animal sounds. Big words on screen make it easy to sing along.\n\nWhich animal is your favorite? Sing your own verse at home!\n\n#OldMacDonald #NurseryRhymes #KidsSongs #AnimalSounds #ToddlerSongs",
+  "providers": [
+   {
+    "network": "instagram"
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/vertical-video.mp4"
+  ],
+  "videoThumbnailUrl": "https://raw.githubusercontent.com/coder-bijay/little-toodle-videos/main/day-06/vertical-cover.jpg",
+  "publicationDate": {
+   "dateTime": "2026-12-31T18:33:00",
+   "timezone": "Asia/Katmandu"
+  },
+  "instagramData": {
+   "type": "REEL",
+   "isAiGenerated": true
+  }
+ }
+]
