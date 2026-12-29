@@ -6,7 +6,7 @@ DONE: videos 1, 2, 3 and 4 (video 4 on YouTube and Shorts: 29 Dec, 2:15 PM).
 
 SCHEDULED IN METRICOOL
 
-VIDEO 5: 30 Dec, 6:30 PM: YouTube and Shorts. 1 Jan, 10:00 AM: TikTok and Instagram
+VIDEO 5: 30 Dec, 6:30 PM: YouTube. 1 Jan, 10:00 AM: TikTok and Instagram. SHORT WAITS FOR BUFFER
 Why Do We Fart?! 💨 Gross but TRUE Science
 Folder: day-05-why-we-fart
 
@@ -32,7 +32,7 @@ Folder: day-23-leo-big-fib-5-bravest-word
 
 WAITING FOR BUFFER (or a paid plan), in this order
 
-VIDEO 7: waiting
+VIDEO 7: 29 Dec, 6:30 PM: TikTok (scheduled). YouTube, Short and Instagram wait
 How High Could You Jump on the Moon?! 🌙🚀
 Folder: day-07-space-jump
 
